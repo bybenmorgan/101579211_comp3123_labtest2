@@ -1,0 +1,150 @@
+.weather-app {
+  width: min(100% - 32px, 600px);
+  margin: 48px auto;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin: 0 0 24px;
+}
+
+.city-search label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #96aabd;
+  border-radius: 8px;
+  color: inherit;
+  background: white;
+}
+
+.search-row button {
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #174e73;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-row button:hover {
+  background: #113d5b;
+}
+
+.weather-card,
+.message {
+  margin: 20px 0 0;
+  padding: 24px;
+  border: 1px solid #cbdce7;
+  border-radius: 14px;
+  background: white;
+}
+
+.weather-card.day {
+  background: #d8ecf9;
+}
+
+.weather-card.night {
+  background: #253755;
+  border-color: #253755;
+  color: #fff;
+}
+
+.weather-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.weather-summary h2 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+
+.region,
+.condition {
+  margin: 4px 0 0;
+}
+
+.temperature {
+  font-size: clamp(2.65rem, 11vw, 4rem);
+  font-weight: 650;
+  line-height: 1;
+  margin: 20px 0 0;
+}
+
+.high-low {
+  margin: 14px 0 0;
+  font-size: 0.95rem;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 20px 0 0;
+}
+
+.weather-details > div {
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.weather-details dt,
+.updated,
+.credit {
+  font-size: 0.875rem;
+}
+
+.weather-details dd {
+  font-weight: 600;
+  margin: 4px 0 0;
+}
+
+.updated {
+  margin: 16px 0 0;
+}
+
+.error {
+  background: #fff1ef;
+  border-color: #d69a95;
+  color: #8d2626;
+}
+
+.credit {
+  margin-top: 16px;
+}
+
+@media (max-width: 520px) {
+  .weather-app {
+    margin-top: 28px;
+  }
+
+  .weather-card,
+  .message {
+    padding: 16px;
+  }
+
+  .weather-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .weather-summary img {
+    width: 76px;
+    height: 76px;
+  }
+}
