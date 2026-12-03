@@ -20,3 +20,17 @@ The app uses [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api
 The weather codes are mapped to icons from [OpenWeatherMap](https://openweathermap.org/api/weather-conditions). The card uses the API's day/night value to choose its theme.
 
 The search uses React state and an effect. RxJS connects the two requests and the effect unsubscribes when a new search starts. The weather card receives the result as a prop.
+
+## Screenshots
+
+**Toronto on startup**
+
+![Default weather for Toronto](screenshots/toronto.jpg)
+
+**Halifax search**
+
+![Weather for Halifax after searching](screenshots/halifax.jpg)
+
+**City not found**
+
+![Error after searching for a city that does not exist](screenshots/city-not-found.jpg)
